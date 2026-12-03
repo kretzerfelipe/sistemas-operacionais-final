@@ -1,0 +1,6 @@
+*.exe
+!exec-win/sofinal.exe
+build/bin
+frontend/node_modules
+frontend/dist
+.idea/
